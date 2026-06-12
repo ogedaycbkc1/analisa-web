@@ -1,0 +1,1905 @@
+{
+  "teams": {
+    "188": {
+      "updatedAt": "2026-04-17T19:38:41.637Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "Xeppaa",
+          "v1c",
+          "Zellsis",
+          "penny",
+          "OXY",
+          "Immi",
+          "Veer"
+        ]
+      }
+    },
+    "278": {
+      "updatedAt": "2026-04-17T19:38:55.472Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "Meiy",
+          "SSeeS",
+          "yatsuka",
+          "Caedye",
+          "Akame",
+          "Vorz",
+          "Melofovia",
+          "NorthernLights"
+        ]
+      }
+    },
+    "367": {
+      "updatedAt": "2026-04-17T19:43:57.156Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "MiradaNinja",
+          "Kimbo",
+          "skyppervz",
+          "Tuli",
+          "M1key",
+          "Pule"
+        ]
+      }
+    },
+    "427": {
+      "updatedAt": "2026-04-17T19:38:42.792Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "P0PPIN",
+          "Eggsterr",
+          "Demon1",
+          "Rossy",
+          "keznit",
+          "ion",
+          "Inspire",
+          "Stunner",
+          "WKN"
+        ]
+      }
+    },
+    "466": {
+      "updatedAt": "2026-06-11T10:32:25.363Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "natz",
+          "Nakya",
+          "d3ffo",
+          "Shiro",
+          "NcSlasher",
+          "Mycroft",
+          "Fields",
+          "roseau",
+          "Owljan"
+        ]
+      }
+    },
+    "474": {
+      "updatedAt": "2026-04-17T19:43:47.090Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "nAts",
+          "purp0",
+          "wayne",
+          "MiniBoo",
+          "kamo",
+          "Harmii",
+          "cauzed",
+          "Mol",
+          "LohaN",
+          "yaotziN.",
+          "Bacon9"
+        ]
+      }
+    },
+    "623": {
+      "updatedAt": "2026-06-07T12:58:29.673Z",
+      "data": {
+        "form": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "PTC",
+          "Kadoom",
+          "Apinya",
+          "Laz",
+          "NIZ",
+          "Leaf",
+          "MYM",
+          "Psychopath"
+        ]
+      }
+    },
+    "624": {
+      "updatedAt": "2026-06-11T10:32:35.470Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "invy",
+          "Jinggg",
+          "f0rsakeN",
+          "d4v41",
+          "something",
+          "Tommy",
+          "alecks",
+          "Wendler",
+          "Panda"
+        ]
+      }
+    },
+    "731": {
+      "updatedAt": "2026-04-17T19:38:49.282Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "splash",
+          "Scales",
+          "Erv",
+          "sword9",
+          "slowly",
+          "fc4t",
+          "hypnotizing",
+          "Billyo"
+        ]
+      }
+    },
+    "876": {
+      "updatedAt": "2026-04-17T19:38:59.161Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.6,
+        "kast": 85,
+        "roster": [
+          "iluri",
+          "MAGNUM",
+          "Lime",
+          "Proxh",
+          "kozzy",
+          "Tom",
+          "Itopata",
+          "ShadoW",
+          "daky"
+        ]
+      }
+    },
+    "918": {
+      "updatedAt": "2026-06-11T10:32:52.252Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "PatMen",
+          "UdoTan",
+          "Kr1stal",
+          "xavi8k",
+          "Autumn",
+          "Vatsal",
+          "FrosT",
+          "vladk0r",
+          "Platoon",
+          "taeri",
+          "UnknowN"
+        ]
+      }
+    },
+    "1001": {
+      "updatedAt": "2026-06-11T10:32:40.000Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.6,
+        "kast": 85,
+        "roster": [
+          "Boo",
+          "koshmaras",
+          "Wo0t",
+          "RieNs",
+          "benjyfishy",
+          "Niklas",
+          "Copper",
+          "neilzinho",
+          "weber",
+          "Rob",
+          "Beni"
+        ]
+      }
+    },
+    "1034": {
+      "updatedAt": "2026-06-11T10:32:57.040Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "Ethan",
+          "keiko",
+          "brawk",
+          "mada",
+          "skuba",
+          "Ry",
+          "bonkar",
+          "mitch"
+        ]
+      }
+    },
+    "1120": {
+      "updatedAt": "2026-06-11T10:32:43.373Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "nobody",
+          "ZmjjKK",
+          "CHICHOO",
+          "Smoggy",
+          "Jieni7",
+          "zjc",
+          "cb",
+          "Hibari",
+          "Autumn",
+          "Indigo",
+          "signed"
+        ]
+      }
+    },
+    "1184": {
+      "updatedAt": "2026-06-11T10:32:44.695Z",
+      "data": {
+        "form": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "s0pp",
+          "xeus",
+          "yetujey",
+          "KROSTALY",
+          "sociablEE",
+          "baha",
+          "AtaKaptan",
+          "qRaxs",
+          "MrFaliN",
+          "Mighty",
+          "Vlad",
+          "Bambino"
+        ]
+      }
+    },
+    "1981": {
+      "updatedAt": "2026-04-17T19:39:01.729Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "doozy",
+          "Ro0t",
+          "Frostt",
+          "b3zginn",
+          "Elyxo",
+          "X3ryo",
+          "Rauin",
+          "Gen1us",
+          "QUN"
+        ]
+      }
+    },
+    "2059": {
+      "updatedAt": "2026-06-11T10:32:41.440Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "Jamppi",
+          "PROFEK",
+          "Derke",
+          "Chronicle",
+          "Sayonara",
+          "Bangovic",
+          "PAL",
+          "Scuttt",
+          "slk"
+        ]
+      }
+    },
+    "2359": {
+      "updatedAt": "2026-06-11T10:32:37.124Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "kiNgg",
+          "spike",
+          "blowz",
+          "Neon",
+          "Sato",
+          "Onur",
+          "Jhein"
+        ]
+      }
+    },
+    "2406": {
+      "updatedAt": "2026-04-17T19:38:44.199Z",
+      "data": {
+        "form": [
+          "W",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "artzin",
+          "nerve",
+          "eeiu",
+          "koalanoob",
+          "alym",
+          "basic",
+          "shaW",
+          "Kamino"
+        ]
+      }
+    },
+    "2593": {
+      "updatedAt": "2026-04-17T19:43:44.090Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "Boaster",
+          "crashies",
+          "kaajak",
+          "Veqaj",
+          "Alfajer",
+          "CoJo",
+          "Milan",
+          "Desmo",
+          "Szed"
+        ]
+      }
+    },
+    "3136": {
+      "updatedAt": "2026-06-11T10:32:17.664Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "slathom999",
+          "tesseract",
+          "ZYND",
+          "marky",
+          "whitecat",
+          "Retrac",
+          "Eraxx"
+        ]
+      }
+    },
+    "3478": {
+      "updatedAt": "2026-04-17T19:43:42.928Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "qpert",
+          "al0rante",
+          "cNed",
+          "NINJA",
+          "seven",
+          "thinkii",
+          "ZaeS",
+          "Koyo"
+        ]
+      }
+    },
+    "3713": {
+      "updatedAt": "2026-06-07T12:58:32.594Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "SkRossi",
+          "RvK",
+          "Yuvi",
+          "Anq",
+          "xexxar",
+          "hacker"
+        ]
+      }
+    },
+    "4050": {
+      "updatedAt": "2026-06-11T10:33:03.583Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "Leviathan",
+          "Killua",
+          "primmie",
+          "JitBoyS",
+          "Crws",
+          "seph1roth",
+          "thyy",
+          "THEELOVEFAMILY",
+          "Sushiboys"
+        ]
+      }
+    },
+    "4330": {
+      "updatedAt": "2026-06-07T12:58:34.340Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.6,
+        "kast": 85,
+        "roster": [
+          "f1cio",
+          "bucute",
+          "YESicaN",
+          "Nia",
+          "twilight",
+          "Mihlog",
+          "Kawa"
+        ]
+      }
+    },
+    "4569": {
+      "updatedAt": "2026-04-17T19:39:11.802Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "aimhunterr",
+          "Aljassmi",
+          "DVDOV",
+          "kasper",
+          "Ebeeee",
+          "TTyke"
+        ]
+      }
+    },
+    "5091": {
+      "updatedAt": "2026-04-17T19:39:16.738Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "BarcK",
+          "Demiurge",
+          "puggy",
+          "Opex",
+          "deyten",
+          "Zealous"
+        ]
+      }
+    },
+    "5248": {
+      "updatedAt": "2026-04-17T19:38:45.351Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "C0M",
+          "supamen",
+          "bao",
+          "Okeanos",
+          "dgzin",
+          "pho",
+          "potter",
+          "meco1e"
+        ]
+      }
+    },
+    "5448": {
+      "updatedAt": "2026-04-17T19:38:54.338Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "Absol",
+          "SyouTa",
+          "SugarZ3ro",
+          "eKo",
+          "Xdll",
+          "ryota-",
+          "XQQ",
+          "gya9",
+          "Mini"
+        ]
+      }
+    },
+    "6199": {
+      "updatedAt": "2026-04-17T19:43:48.492Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "JessieVash",
+          "kellyS",
+          "Sylvan",
+          "BerserX",
+          "Rimuru",
+          "Zeus",
+          "yamyam yui",
+          "Rbtx",
+          "skye"
+        ]
+      }
+    },
+    "6392": {
+      "updatedAt": "2026-04-17T19:44:01.386Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "nekky",
+          "Izzy",
+          "audaz",
+          "Favian",
+          "echo",
+          "afr0nfire"
+        ]
+      }
+    },
+    "6456": {
+      "updatedAt": "2026-06-07T12:58:38.766Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "theia",
+          "edith",
+          "melya",
+          "evv",
+          "Jazzyk1ns",
+          "Coach Joe",
+          "L4CE"
+        ]
+      }
+    },
+    "6869": {
+      "updatedAt": "2026-06-05T16:04:29.714Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "popogachi",
+          "Frxeez",
+          "oitaN",
+          "kAyle",
+          "SID",
+          "gainpe",
+          "yukufuru",
+          "sitimentyo",
+          "poem"
+        ]
+      }
+    },
+    "6882": {
+      "updatedAt": "2026-04-17T19:39:17.940Z",
+      "data": {
+        "form": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "Pa1ze",
+          "MOLSI",
+          "shinnok",
+          "Serial",
+          "pyrolll",
+          "Kuba",
+          "realeggoo",
+          "Kny",
+          "Tpape"
+        ]
+      }
+    },
+    "7412": {
+      "updatedAt": "2026-06-09T16:15:25.675Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "Dano",
+          "Tura",
+          "WIRE",
+          "Tastyy",
+          "Ivy",
+          "Fri",
+          "Jay"
+        ]
+      }
+    },
+    "7511": {
+      "updatedAt": "2026-06-09T16:15:28.651Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "antG",
+          "ponix",
+          "tok1o",
+          "dods",
+          "micaela",
+          "mmonch",
+          "monse",
+          "bonzitt",
+          "mizu",
+          "Miharu"
+        ]
+      }
+    },
+    "8185": {
+      "updatedAt": "2026-04-17T19:38:46.749Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "MaKo",
+          "Hermes",
+          "yong",
+          "free1ng",
+          "HYUNMIN",
+          "BeYN",
+          "Flicker",
+          "termi",
+          "glow",
+          "Argency"
+        ]
+      }
+    },
+    "8310": {
+      "updatedAt": "2026-06-11T10:32:33.201Z",
+      "data": {
+        "form": [
+          "W",
+          "L",
+          "W",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "Temai",
+          "Buffala",
+          "GuterWoman",
+          "Atisca",
+          "yanbry",
+          "anadangel",
+          "xaan",
+          "SRyder"
+        ]
+      }
+    },
+    "8877": {
+      "updatedAt": "2026-04-17T19:43:58.614Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "dos9",
+          "LewN",
+          "Avez",
+          "SUYGETSU",
+          "N4RRATE",
+          "sheydos",
+          "ENGH",
+          "ZE1SH"
+        ]
+      }
+    },
+    "9071": {
+      "updatedAt": "2026-04-17T19:39:00.301Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "NeFi",
+          "henky",
+          "demek",
+          "Krizz",
+          "bênjiro",
+          "msh",
+          "Kekse",
+          "pr0d1gy"
+        ]
+      }
+    },
+    "9205": {
+      "updatedAt": "2026-06-11T10:32:28.405Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "nicky",
+          "Maka",
+          "freya",
+          "Prix",
+          "Rynoa",
+          "Yuna"
+        ]
+      }
+    },
+    "9425": {
+      "updatedAt": "2026-04-17T19:43:56.008Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "tunaso",
+          "Kramz",
+          "mrtn",
+          "deev",
+          "SykTap",
+          "Darky",
+          "Lolo",
+          "Yuna",
+          "Rojo",
+          "Soren"
+        ]
+      }
+    },
+    "10417": {
+      "updatedAt": "2026-04-17T19:39:07.906Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "zeek",
+          "alexiiik",
+          "aNguiSt",
+          "mikee",
+          "tomaszy",
+          "Easter",
+          "Njoy",
+          "Perimo",
+          "SAB3R5k"
+        ]
+      }
+    },
+    "11058": {
+      "updatedAt": "2026-06-11T10:32:46.661Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "valyn",
+          "jawgemo",
+          "BABYBAY",
+          "trent",
+          "leaf",
+          "Ambrose",
+          "JoshRT",
+          "shhhack",
+          "Robert"
+        ]
+      }
+    },
+    "11229": {
+      "updatedAt": "2026-04-17T19:43:52.468Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "C1ndeR",
+          "Klaus",
+          "XuNa",
+          "oonzmlp",
+          "Zexy",
+          "nnimu",
+          "TK9",
+          "Rain",
+          "R3THME",
+          "Howard"
+        ]
+      }
+    },
+    "11829": {
+      "updatedAt": "2026-04-17T19:39:05.374Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "felito",
+          "ScelzeR",
+          "Leon",
+          "NoMiss",
+          "pryxi",
+          "Noix"
+        ]
+      }
+    },
+    "11981": {
+      "updatedAt": "2026-06-11T10:33:10.570Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "Nicc",
+          "Flex1n",
+          "Life",
+          "vo0kashu",
+          "Akeman",
+          "SpiritZ1",
+          "NaThanD",
+          "JKH",
+          "1t"
+        ]
+      }
+    },
+    "13576": {
+      "updatedAt": "2026-04-17T19:38:51.845Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "stew",
+          "jkuro",
+          "zhe",
+          "Yuicaw",
+          "coconut",
+          "JIANDAN",
+          "bail",
+          "Desire",
+          "Phong"
+        ]
+      }
+    },
+    "13581": {
+      "updatedAt": "2026-06-11T10:32:47.991Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "WsLeo",
+          "Lysoar",
+          "NoMan",
+          "Rarga",
+          "happywei",
+          "Arty",
+          "hvoya",
+          "steady",
+          "Coffin0"
+        ]
+      }
+    },
+    "14278": {
+      "updatedAt": "2026-06-09T16:15:32.702Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "dodonut",
+          "alexis",
+          "Noia",
+          "sarahcat",
+          "lidyuh",
+          "meL",
+          "lyka",
+          "GUGLi"
+        ]
+      }
+    },
+    "15133": {
+      "updatedAt": "2026-06-09T16:15:26.997Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "CHURRITOS",
+          "Lynxz",
+          "Carmen",
+          "Kyujinn",
+          "Karen",
+          "KamiConK",
+          "Morgan"
+        ]
+      }
+    },
+    "15139": {
+      "updatedAt": "2026-06-11T10:32:31.828Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "Andrehs",
+          "Shotoo",
+          "Ellie",
+          "Cami",
+          "LauGuz",
+          "Inner",
+          "Isao"
+        ]
+      }
+    },
+    "15477": {
+      "updatedAt": "2026-04-17T19:38:57.809Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "lowless",
+          "askoo",
+          "Lucio",
+          "Yotaa",
+          "kztnotrui"
+        ]
+      }
+    },
+    "15491": {
+      "updatedAt": "2026-04-17T19:39:04.209Z",
+      "data": {
+        "form": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "prayy",
+          "luckeRRR",
+          "eNes",
+          "Luc1d",
+          "bucher",
+          "Jini"
+        ]
+      }
+    },
+    "15685": {
+      "updatedAt": "2026-06-07T12:58:31.212Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "Trinity",
+          "Kohliii",
+          "r1seN",
+          "kibojn",
+          "karam1l",
+          "Clashy",
+          "Tanishq",
+          "Preature"
+        ]
+      }
+    },
+    "16301": {
+      "updatedAt": "2026-06-11T10:32:15.857Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "decoy",
+          "diky",
+          "140",
+          "Batenkh",
+          "santnas"
+        ]
+      }
+    },
+    "16411": {
+      "updatedAt": "2026-06-07T12:58:35.716Z",
+      "data": {
+        "form": [
+          "W",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "SmokeA",
+          "FNooB",
+          "Kladenstein",
+          "RozsteR",
+          "SavageYoddha",
+          "ScaR",
+          "Cyrax",
+          "Shivam"
+        ]
+      }
+    },
+    "16971": {
+      "updatedAt": "2026-04-17T19:43:53.682Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "vaiZ",
+          "nx1",
+          "leadssj",
+          "adverso",
+          "rubkkoide",
+          "Godspeed"
+        ]
+      }
+    },
+    "17180": {
+      "updatedAt": "2026-06-05T16:04:20.036Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "Venka",
+          "Hoax",
+          "Techno",
+          "Madelyn",
+          "k1ngkappa",
+          "Rinsat",
+          "Abir",
+          "GodspeedxD"
+        ]
+      }
+    },
+    "17945": {
+      "updatedAt": "2026-04-17T19:39:06.733Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "W",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "Redgar",
+          "reblyik",
+          "kospa1n",
+          "Bishepss",
+          "Raz",
+          "NightMaster",
+          "pops"
+        ]
+      }
+    },
+    "18494": {
+      "updatedAt": "2026-04-17T19:39:09.278Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "Tenshi",
+          "Kipperman",
+          "Destrian",
+          "DeepMans",
+          "izana",
+          "Madrix",
+          "Dumbbell",
+          "Near",
+          "ImAlone"
+        ]
+      }
+    },
+    "19391": {
+      "updatedAt": "2026-04-17T19:39:10.425Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "NowaXxZang",
+          "Yuta",
+          "H1ber",
+          "77even",
+          "hoody",
+          "Warcloown",
+          "esavgabiN",
+          "seYzY"
+        ]
+      }
+    },
+    "19667": {
+      "updatedAt": "2026-04-17T19:39:12.791Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "Lunar",
+          "yaki",
+          "Kaito",
+          "Sami",
+          "Kenma"
+        ]
+      }
+    },
+    "19791": {
+      "updatedAt": "2026-04-17T19:43:54.652Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "benG",
+          "jotinha",
+          "tkzin",
+          "NagZ",
+          "mont1",
+          "phc",
+          "Poper",
+          "bione",
+          "joman",
+          "Miharu"
+        ]
+      }
+    },
+    "19918": {
+      "updatedAt": "2026-04-17T19:39:13.999Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "exe",
+          "VdekJeNN",
+          "xanic",
+          "Celasun",
+          "Xérox",
+          "uveyS094",
+          "nAked",
+          "ardE"
+        ]
+      }
+    },
+    "20697": {
+      "updatedAt": "2026-04-17T19:39:15.142Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "Yigox",
+          "mepeezy",
+          "wtex",
+          "ibonata",
+          "Slaughter",
+          "Mighty",
+          "Meseka"
+        ]
+      }
+    },
+    "20961": {
+      "updatedAt": "2026-04-17T19:39:02.846Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "Mikasa",
+          "SnapS",
+          "JulCáesar",
+          "krish",
+          "Flick",
+          "ShaNker",
+          "DanZe",
+          "Franvix"
+        ]
+      }
+    },
+    "20964": {
+      "updatedAt": "2026-04-17T19:38:56.666Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.51,
+        "kast": 73,
+        "roster": [
+          "keloqz",
+          "poeth",
+          "Ao",
+          "Newzera",
+          "AKUMAAAAA",
+          "Dalin",
+          "Noa"
+        ]
+      }
+    },
+    "21238": {
+      "updatedAt": "2026-06-09T16:15:29.739Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "L"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "m4ndzin",
+          "jubs",
+          "Hinataa",
+          "azul",
+          "Karidana",
+          "Keynnos",
+          "Alonsito"
+        ]
+      }
+    },
+    "21267": {
+      "updatedAt": "2026-06-05T16:04:24.323Z",
+      "data": {
+        "form": [
+          "W",
+          "L",
+          "W",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "canady",
+          "doffy",
+          "aLerT",
+          "Surf",
+          "endoist",
+          "KRX"
+        ]
+      }
+    },
+    "21338": {
+      "updatedAt": "2026-06-05T16:04:30.774Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "Moothie",
+          "fukukeN",
+          "Allen",
+          "Banger",
+          "Sayu",
+          "PirateFlag",
+          "Sovamellow",
+          "Fr0m"
+        ]
+      }
+    },
+    "21627": {
+      "updatedAt": "2026-06-07T12:58:36.775Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "luc1d",
+          "R0meo",
+          "FLAMEE",
+          "LOVE",
+          "MAX",
+          "once he was"
+        ]
+      }
+    },
+    "21711": {
+      "updatedAt": "2026-06-09T16:15:31.350Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "W",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.6,
+        "kast": 85,
+        "roster": [
+          "k0rupt",
+          "Bob",
+          "glowstick",
+          "aluvily",
+          "CHAROD",
+          "qip"
+        ]
+      }
+    },
+    "21770": {
+      "updatedAt": "2026-04-17T19:44:04.839Z",
+      "data": {
+        "form": [
+          "L",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "Tun",
+          "Gold",
+          "Annie",
+          "Angela",
+          "Víz",
+          "xhipfy",
+          "Aurora",
+          "Smiling",
+          "Ilwo"
+        ]
+      }
+    },
+    "21777": {
+      "updatedAt": "2026-04-17T19:44:03.784Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "W",
+          "W"
+        ],
+        "fkpr": 0.57,
+        "kast": 81,
+        "roster": [
+          "Dau7",
+          "Zelyd",
+          "Imvietnamesegirl",
+          "BN",
+          "AMens"
+        ]
+      }
+    },
+    "22088": {
+      "updatedAt": "2026-06-11T10:32:29.653Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "Genssj",
+          "Nini",
+          "Rynoa",
+          "Flop1na",
+          "Satto",
+          "thommy",
+          "Ppx"
+        ]
+      }
+    },
+    "22130": {
+      "updatedAt": "2026-06-05T16:04:22.958Z",
+      "data": {
+        "form": [
+          "W",
+          "W",
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.54,
+        "kast": 77,
+        "roster": [
+          "2GE",
+          "Georggyyy",
+          "Nexi",
+          "Wild0reoo",
+          "kkoruna"
+        ]
+      }
+    },
+    "22344": {
+      "updatedAt": "2026-06-11T10:32:14.524Z",
+      "data": {
+        "form": [
+          "L",
+          "L",
+          "W"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "BORKUM",
+          "NDG",
+          "GabbyDiz",
+          "13RD",
+          "Kel",
+          "eur",
+          "Landry",
+          "vociment",
+          "ZHEVOR"
+        ]
+      }
+    },
+    "22548": {
+      "updatedAt": "2026-06-05T16:04:26.943Z",
+      "data": {
+        "form": [
+          "L",
+          "W"
+        ],
+        "fkpr": 0.48,
+        "kast": 69,
+        "roster": [
+          "Zoltraak",
+          "YzaE",
+          "Xizen",
+          "KitScH",
+          "Rody",
+          "skuzy"
+        ]
+      }
+    },
+    "22549": {
+      "updatedAt": "2026-06-05T16:04:27.997Z",
+      "data": {
+        "form": [
+          "L",
+          "L"
+        ],
+        "fkpr": 0.45,
+        "kast": 65,
+        "roster": [
+          "Taegeuk",
+          "Beom",
+          "rsd",
+          "Efina",
+          "YJ"
+        ]
+      }
+    }
+  }
+}

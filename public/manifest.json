@@ -1,0 +1,21 @@
+{
+    "name": "Analisa Pro",
+    "short_name": "Analisa",
+    "start_url": "analisa.html",
+    "display": "standalone",
+    "background_color": "#020617",
+    "theme_color": "#0f172a",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "ANALISA.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "ANALISA.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

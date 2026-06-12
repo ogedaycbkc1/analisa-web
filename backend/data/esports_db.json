@@ -1,0 +1,6684 @@
+{
+  "updatedAt": "2026-06-11T21:23:07.401Z",
+  "matches": [
+    {
+      "id": "vlr-670469",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "TBD",
+      "away": "TBD",
+      "homeLogo": "/img/vlr/tmp/vlr.png",
+      "awayLogo": "/img/vlr/tmp/vlr.png",
+      "time": "2026-06-15T13:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.81,
+        "ms0": null,
+        "ms2": 1.89
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "H-Player1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player2",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player3",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player4",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player5",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "A-Player1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player2",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player3",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player4",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player5",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "L",
+            "W"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 80,
+        "awayWinRate": 52,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 50,
+        "awayPistolWin": 53,
+        "homeAttackWin": 55,
+        "awayDefWin": 57,
+        "scrapedFkpr": {
+          "home": 0.5,
+          "away": 0.5
+        },
+        "scrapedKast": {
+          "home": 70,
+          "away": 70
+        },
+        "lastUpdate": "2026-06-11T21:23:03.425Z"
+      }
+    },
+    {
+      "id": "vlr-670468",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "TBD",
+      "away": "TBD",
+      "homeLogo": "/img/vlr/tmp/vlr.png",
+      "awayLogo": "/img/vlr/tmp/vlr.png",
+      "time": "2026-06-15T10:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.85,
+        "ms0": null,
+        "ms2": 1.85
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "H-Player1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player2",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player3",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player4",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player5",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "A-Player1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player2",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player3",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player4",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player5",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "L",
+            "W"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 79,
+        "awayWinRate": 80,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 42,
+        "awayPistolWin": 46,
+        "homeAttackWin": 49,
+        "awayDefWin": 51,
+        "scrapedFkpr": {
+          "home": 0.5,
+          "away": 0.5
+        },
+        "scrapedKast": {
+          "home": 70,
+          "away": 70
+        },
+        "lastUpdate": "2026-06-11T21:23:03.206Z"
+      }
+    },
+    {
+      "id": "vlr-670473",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "TBD",
+      "away": "TBD",
+      "homeLogo": "/img/vlr/tmp/vlr.png",
+      "awayLogo": "/img/vlr/tmp/vlr.png",
+      "time": "2026-06-14T13:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.89,
+        "ms0": null,
+        "ms2": 1.81
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "H-Player1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player2",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player3",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player4",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player5",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "A-Player1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player2",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player3",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player4",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player5",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "L",
+            "W"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 80,
+        "awayWinRate": 51,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 45,
+        "awayPistolWin": 48,
+        "homeAttackWin": 51,
+        "awayDefWin": 53,
+        "scrapedFkpr": {
+          "home": 0.5,
+          "away": 0.5
+        },
+        "scrapedKast": {
+          "home": 70,
+          "away": 70
+        },
+        "lastUpdate": "2026-06-11T21:23:02.974Z"
+      }
+    },
+    {
+      "id": "vlr-670472",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "TBD",
+      "away": "TBD",
+      "homeLogo": "/img/vlr/tmp/vlr.png",
+      "awayLogo": "/img/vlr/tmp/vlr.png",
+      "time": "2026-06-14T10:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.84,
+        "ms0": null,
+        "ms2": 1.86
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "H-Player1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player2",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player3",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player4",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "H-Player5",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "A-Player1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player2",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player3",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player4",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "A-Player5",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "L",
+            "W"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 79,
+        "awayWinRate": 80,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 57,
+        "awayPistolWin": 41,
+        "homeAttackWin": 45,
+        "awayDefWin": 47,
+        "scrapedFkpr": {
+          "home": 0.5,
+          "away": 0.5
+        },
+        "scrapedKast": {
+          "home": 70,
+          "away": 70
+        },
+        "lastUpdate": "2026-06-11T21:23:02.742Z"
+      }
+    },
+    {
+      "id": "vlr-670464",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "G2 Esports",
+      "away": "Xi Lai Gaming",
+      "homeLogo": "https://owcdn.net/img/633822848a741.png",
+      "awayLogo": "https://owcdn.net/img/671742f863b9b.png",
+      "time": "2026-06-13T13:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.88,
+        "ms0": null,
+        "ms2": 1.82
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "valyn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "jawgemo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "BABYBAY",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "trent",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "leaf",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "WsLeo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Lysoar",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NoMan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rarga",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "happywei",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 84,
+        "awayWinRate": 71,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 51,
+        "awayPistolWin": 54,
+        "homeAttackWin": 55,
+        "awayDefWin": 57,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T21:23:02.518Z"
+      }
+    },
+    {
+      "id": "vlr-670465",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "EDward Gaming",
+      "away": "FUT Esports",
+      "homeLogo": "https://owcdn.net/img/62c82049253b2.png",
+      "awayLogo": "https://owcdn.net/img/632be9976b8fe.png",
+      "time": "2026-06-13T10:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.88,
+        "ms0": null,
+        "ms2": 1.82
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "nobody",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "ZmjjKK",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "CHICHOO",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Smoggy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Jieni7",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "s0pp",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xeus",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "yetujey",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "KROSTALY",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "sociablEE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 85,
+        "awayWinRate": 58,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 59,
+        "awayPistolWin": 42,
+        "homeAttackWin": 46,
+        "awayDefWin": 48,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.51
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 73
+        },
+        "lastUpdate": "2026-06-11T21:23:02.224Z"
+      }
+    },
+    {
+      "id": "vlr-670467",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "Team Heretics",
+      "away": "Team Vitality",
+      "homeLogo": "https://owcdn.net/img/637b755224c12.png",
+      "awayLogo": "https://owcdn.net/img/6466d79e1ed40.png",
+      "time": "2026-06-12T13:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.82,
+        "ms0": null,
+        "ms2": 1.88
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Boo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "koshmaras",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Wo0t",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "RieNs",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "benjyfishy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Jamppi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "PROFEK",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Derke",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Chronicle",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Sayonara",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 95,
+        "awayWinRate": 88,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 54,
+        "awayPistolWin": 58,
+        "homeAttackWin": 58,
+        "awayDefWin": 45,
+        "scrapedFkpr": {
+          "home": 0.6,
+          "away": 0.57
+        },
+        "scrapedKast": {
+          "home": 85,
+          "away": 81
+        },
+        "lastUpdate": "2026-06-11T21:23:01.903Z"
+      }
+    },
+    {
+      "id": "vlr-670466",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "Paper Rex",
+      "away": "LEVIATÁN",
+      "homeLogo": "https://owcdn.net/img/62bbeba74d5cb.png",
+      "awayLogo": "https://owcdn.net/img/61b8888cc3860.png",
+      "time": "2026-06-12T10:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.85,
+        "ms0": null,
+        "ms2": 1.85
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "invy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Jinggg",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "f0rsakeN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "d4v41",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "something",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "kiNgg",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "spike",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "blowz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Neon",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Sato",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "L"
+          ],
+          "away": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 86,
+        "awayWinRate": 73,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 47,
+        "awayPistolWin": 50,
+        "homeAttackWin": 52,
+        "awayDefWin": 54,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T21:23:01.463Z"
+      }
+    },
+    {
+      "id": "vlr-669119",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Game Changers 2026: LATAM North Stage 2",
+      "home": "MYVRA GC",
+      "away": "FUSION X",
+      "homeLogo": "https://owcdn.net/img/65d5cfb7cbe17.png",
+      "awayLogo": "https://owcdn.net/img/63bde15e27452.png",
+      "time": "2026-06-11T21:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.85,
+        "ms0": null,
+        "ms2": 1.85
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Andrehs",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Shotoo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Ellie",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Cami",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "LauGuz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Temai",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Buffala",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "GuterWoman",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Atisca",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "yanbry",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 37,
+        "awayWinRate": 66,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 40,
+        "awayPistolWin": 57,
+        "homeAttackWin": 58,
+        "awayDefWin": 56,
+        "scrapedFkpr": {
+          "home": 0.48,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 69,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T21:23:00.915Z"
+      }
+    },
+    {
+      "id": "vlr-669101",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Game Changers 2026: LATAM South Stage 2",
+      "home": "LEVIATÁN GC",
+      "away": "Daruma Synergy",
+      "homeLogo": "https://owcdn.net/img/61b8888cc3860.png",
+      "awayLogo": "https://owcdn.net/img/69e040a7b6cb7.png",
+      "time": "2026-06-11T18:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.8,
+        "ms0": null,
+        "ms2": 1.9
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "nicky",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Maka",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "freya",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Prix",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rynoa",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Genssj",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Nini",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rynoa",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Flop1na",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Satto",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "L"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 20,
+        "awayWinRate": 21,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 45,
+        "awayPistolWin": 41,
+        "homeAttackWin": 46,
+        "awayDefWin": 59,
+        "scrapedFkpr": {
+          "home": 0.48,
+          "away": 0.48
+        },
+        "scrapedKast": {
+          "home": 69,
+          "away": 69
+        },
+        "lastUpdate": "2026-06-11T21:23:00.519Z"
+      }
+    },
+    {
+      "id": "vlr-684634",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: Southeast Asia Split 2",
+      "home": "Oasis Gaming",
+      "away": "BOOM Esports",
+      "homeLogo": "https://owcdn.net/img/629f15187dd71.png",
+      "awayLogo": "https://owcdn.net/img/629f1bdae82ab.png",
+      "time": "2026-06-11T09:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.88,
+        "ms0": null,
+        "ms2": 1.82
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "slathom999",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "tesseract",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "ZYND",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "marky",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "whitecat",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "natz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Nakya",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "d3ffo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Shiro",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NcSlasher",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "L"
+          ],
+          "away": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Haven, Lotus, Split",
+        "homeWinRate": 50,
+        "awayWinRate": 65,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 40,
+        "awayPistolWin": 44,
+        "homeAttackWin": 47,
+        "awayDefWin": 49,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.57
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 81
+        },
+        "lastUpdate": "2026-06-11T21:23:03.699Z"
+      }
+    },
+    {
+      "id": "vlr-684633",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: Southeast Asia Split 2",
+      "home": "Looking For Home",
+      "away": "Trinity",
+      "homeLogo": "https://owcdn.net/img/6a14751b0d368.png",
+      "awayLogo": "https://owcdn.net/img/698c77f5ed4d3.png",
+      "time": "2026-06-11T07:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.84,
+        "ms0": null,
+        "ms2": 1.86
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "BORKUM",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NDG",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "GabbyDiz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "13RD",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kel",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "decoy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "diky",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "140",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Batenkh",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "santnas",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        "map": "Breeze, Ascent, Lotus",
+        "homeWinRate": 30,
+        "awayWinRate": 50,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 52,
+        "awayPistolWin": 56,
+        "homeAttackWin": 56,
+        "awayDefWin": 58,
+        "scrapedFkpr": {
+          "home": 0.48,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 69,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T21:23:03.932Z"
+      }
+    },
+    {
+      "id": "vlr-684618",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "Global Esports",
+      "away": "Xi Lai Gaming",
+      "homeLogo": "https://owcdn.net/img/629f316ddd4dd.png",
+      "awayLogo": "https://owcdn.net/img/671742f863b9b.png",
+      "time": "2026-06-10T13:40:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.89,
+        "ms0": null,
+        "ms2": 1.81
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "PatMen",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "UdoTan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kr1stal",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xavi8k",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Autumn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "WsLeo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Lysoar",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NoMan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rarga",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "happywei",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "Haven, Lotus, Breeze",
+        "homeWinRate": 70,
+        "awayWinRate": 72,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 48,
+        "awayPistolWin": 51,
+        "homeAttackWin": 53,
+        "awayDefWin": 55,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T21:23:04.308Z"
+      }
+    },
+    {
+      "id": "vlr-684619",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "FUT Esports",
+      "away": "NRG",
+      "homeLogo": "https://owcdn.net/img/632be9976b8fe.png",
+      "awayLogo": "https://owcdn.net/img/6610f026c1a9e.png",
+      "time": "2026-06-10T10:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "odds": {
+        "ms1": 1.89,
+        "ms0": null,
+        "ms2": 1.81
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "s0pp",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xeus",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "yetujey",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "KROSTALY",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "sociablEE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Ethan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "keiko",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "brawk",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "mada",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "skuba",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ],
+          "away": [
+            "L",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Lotus, Haven, Fracture",
+        "homeWinRate": 58,
+        "awayWinRate": 73,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 56,
+        "awayPistolWin": 59,
+        "homeAttackWin": 59,
+        "awayDefWin": 46,
+        "scrapedFkpr": {
+          "home": 0.51,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 73,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T21:23:04.728Z"
+      }
+    },
+    {
+      "id": "vlr-684617",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "Global Esports",
+      "away": "FULL SENSE",
+      "homeLogo": "https://owcdn.net/img/629f316ddd4dd.png",
+      "awayLogo": "https://owcdn.net/img/6537a7954d915.png",
+      "time": "2026-06-09T13:20:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "odds": {
+        "ms1": 1.88,
+        "ms0": null,
+        "ms2": 1.82
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "PatMen",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "UdoTan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kr1stal",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xavi8k",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Autumn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Leviathan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Killua",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "primmie",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "JitBoyS",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Crws",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Split, Breeze, Pearl",
+        "homeWinRate": 69,
+        "awayWinRate": 28,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 40,
+        "awayPistolWin": 43,
+        "homeAttackWin": 47,
+        "awayDefWin": 49,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.45
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 65
+        },
+        "lastUpdate": "2026-06-11T21:23:05.086Z"
+      }
+    },
+    {
+      "id": "vlr-684616",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "Dragon Ranger Gaming",
+      "away": "Xi Lai Gaming",
+      "homeLogo": "https://owcdn.net/img/642233fc01f26.png",
+      "awayLogo": "https://owcdn.net/img/671742f863b9b.png",
+      "time": "2026-06-09T10:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.89,
+        "ms0": null,
+        "ms2": 1.81
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Nicc",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Flex1n",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Life",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "vo0kashu",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Akeman",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "WsLeo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Lysoar",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NoMan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rarga",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "happywei",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "Haven, Fracture, Split",
+        "homeWinRate": 26,
+        "awayWinRate": 69,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 52,
+        "awayPistolWin": 56,
+        "homeAttackWin": 56,
+        "awayDefWin": 58,
+        "scrapedFkpr": {
+          "home": 0.45,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 65,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T21:23:05.440Z"
+      }
+    },
+    {
+      "id": "vlr-684615",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "NRG",
+      "away": "LEVIATÁN",
+      "homeLogo": "https://owcdn.net/img/6610f026c1a9e.png",
+      "awayLogo": "https://owcdn.net/img/61b8888cc3860.png",
+      "time": "2026-06-08T13:15:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.85,
+        "ms0": null,
+        "ms2": 1.85
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Ethan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "keiko",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "brawk",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "mada",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "skuba",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "kiNgg",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "spike",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "blowz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Neon",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Sato",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "Ascent, Lotus, Pearl",
+        "homeWinRate": 67,
+        "awayWinRate": 68,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 44,
+        "awayPistolWin": 48,
+        "homeAttackWin": 50,
+        "awayDefWin": 52,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T21:23:05.744Z"
+      }
+    },
+    {
+      "id": "vlr-684614",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "Team Vitality",
+      "away": "FUT Esports",
+      "homeLogo": "https://owcdn.net/img/6466d79e1ed40.png",
+      "awayLogo": "https://owcdn.net/img/632be9976b8fe.png",
+      "time": "2026-06-08T10:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "odds": {
+        "ms1": 1.87,
+        "ms0": null,
+        "ms2": 1.83
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Jamppi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "PROFEK",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Derke",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Chronicle",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Sayonara",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "s0pp",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xeus",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "yetujey",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "KROSTALY",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "sociablEE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Pearl, Haven, Fracture",
+        "homeWinRate": 80,
+        "awayWinRate": 53,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 57,
+        "awayPistolWin": 40,
+        "homeAttackWin": 45,
+        "awayDefWin": 47,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.51
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 73
+        },
+        "lastUpdate": "2026-06-11T21:23:06.118Z"
+      }
+    },
+    {
+      "id": "vlr-684612",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "LEVIATÁN",
+      "away": "Global Esports",
+      "homeLogo": "https://owcdn.net/img/61b8888cc3860.png",
+      "awayLogo": "https://owcdn.net/img/629f316ddd4dd.png",
+      "time": "2026-06-07T12:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "odds": {
+        "ms1": 1.87,
+        "ms0": null,
+        "ms2": 1.83
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "kiNgg",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "spike",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "blowz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Neon",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Sato",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "PatMen",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "UdoTan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kr1stal",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xavi8k",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Autumn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Pearl, Fracture, Split",
+        "homeWinRate": 63,
+        "awayWinRate": 64,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 41,
+        "awayPistolWin": 44,
+        "homeAttackWin": 48,
+        "awayDefWin": 50,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T21:23:06.647Z"
+      }
+    },
+    {
+      "id": "vlr-684611",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "FULL SENSE",
+      "away": "FUT Esports",
+      "homeLogo": "https://owcdn.net/img/6537a7954d915.png",
+      "awayLogo": "https://owcdn.net/img/632be9976b8fe.png",
+      "time": "2026-06-07T10:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.89,
+        "ms0": null,
+        "ms2": 1.81
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Leviathan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Killua",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "primmie",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "JitBoyS",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Crws",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "s0pp",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xeus",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "yetujey",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "KROSTALY",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "sociablEE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Fracture, Haven, Lotus",
+        "homeWinRate": 20,
+        "awayWinRate": 49,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 53,
+        "awayPistolWin": 57,
+        "homeAttackWin": 57,
+        "awayDefWin": 59,
+        "scrapedFkpr": {
+          "home": 0.45,
+          "away": 0.51
+        },
+        "scrapedKast": {
+          "home": 65,
+          "away": 73
+        },
+        "lastUpdate": "2026-06-11T21:23:07.401Z"
+      }
+    },
+    {
+      "id": "vlr-684610",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "Team Vitality",
+      "away": "Dragon Ranger Gaming",
+      "homeLogo": "https://owcdn.net/img/6466d79e1ed40.png",
+      "awayLogo": "https://owcdn.net/img/642233fc01f26.png",
+      "time": "2026-06-06T12:30:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.88,
+        "ms0": null,
+        "ms2": 1.82
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Jamppi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "PROFEK",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Derke",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Chronicle",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Sayonara",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Nicc",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Flex1n",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Life",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "vo0kashu",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Akeman",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Lotus, Breeze, Haven",
+        "homeWinRate": 75,
+        "awayWinRate": 20,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 45,
+        "awayPistolWin": 49,
+        "homeAttackWin": 51,
+        "awayDefWin": 53,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.45
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 65
+        },
+        "lastUpdate": "2026-06-11T12:21:37.572Z"
+      }
+    },
+    {
+      "id": "vlr-684613",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Valorant Masters London 2026",
+      "home": "Xi Lai Gaming",
+      "away": "NRG",
+      "homeLogo": "https://owcdn.net/img/671742f863b9b.png",
+      "awayLogo": "https://owcdn.net/img/6610f026c1a9e.png",
+      "time": "2026-06-06T10:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.85,
+        "ms0": null,
+        "ms2": 1.85
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "WsLeo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Lysoar",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NoMan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rarga",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "happywei",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Ethan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "keiko",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "brawk",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "mada",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "skuba",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Pearl, Lotus, Fracture",
+        "homeWinRate": 64,
+        "awayWinRate": 66,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 49,
+        "awayPistolWin": 52,
+        "homeAttackWin": 54,
+        "awayDefWin": 56,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-11T10:33:33.293Z"
+      }
+    },
+    {
+      "id": "vlr-669118",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Game Changers 2026: LATAM North Stage 2",
+      "home": "Akave Esports GC",
+      "away": "Contra GC",
+      "homeLogo": "https://owcdn.net/img/61da5f0488060.png",
+      "awayLogo": "https://owcdn.net/img/66572b1da4d79.png",
+      "time": "2026-06-05T21:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.82,
+        "ms0": null,
+        "ms2": 1.88
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Dano",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Tura",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "WIRE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Tastyy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Ivy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "CHURRITOS",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Lynxz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Carmen",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kyujinn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Karen",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Breeze, Pearl, N/A",
+        "homeWinRate": 78,
+        "awayWinRate": 23,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 48,
+        "awayPistolWin": 45,
+        "homeAttackWin": 49,
+        "awayDefWin": 47,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.45
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 65
+        },
+        "lastUpdate": "2026-06-09T17:24:34.973Z"
+      }
+    },
+    {
+      "id": "vlr-669100",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Game Changers 2026: LATAM South Stage 2",
+      "home": "KRÜ BLAZE",
+      "away": "Looking For Laburo",
+      "homeLogo": "https://owcdn.net/img/6704ad6a515a1.png",
+      "awayLogo": "/img/vlr/tmp/vlr.png",
+      "time": "2026-06-05T18:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.84,
+        "ms0": null,
+        "ms2": 1.86
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "antG",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "ponix",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "tok1o",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "dods",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "micaela",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "m4ndzin",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "jubs",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Hinataa",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "azul",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Karidana",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "L"
+          ],
+          "away": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        "map": "Pearl, Split, Ascent",
+        "homeWinRate": 19,
+        "awayWinRate": 48,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 52,
+        "awayPistolWin": 49,
+        "homeAttackWin": 52,
+        "awayDefWin": 50,
+        "scrapedFkpr": {
+          "home": 0.48,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 69,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-09T17:24:35.462Z"
+      }
+    },
+    {
+      "id": "vlr-681643",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Game Changers 2026: North America Stage 1",
+      "home": "SwimTrek Blue",
+      "away": "Shopify Rebellion Gold",
+      "homeLogo": "https://owcdn.net/img/69e1159f47d88.png",
+      "awayLogo": "https://owcdn.net/img/679314e3d25f4.png",
+      "time": "2026-06-05T17:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "odds": {
+        "ms1": 1.89,
+        "ms0": null,
+        "ms2": 1.81
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "k0rupt",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Bob",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "glowstick",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "aluvily",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "CHAROD",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "dodonut",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "alexis",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Noia",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "sarahcat",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "lidyuh",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Fracture, Lotus, Ascent, Breeze, Haven",
+        "homeWinRate": 95,
+        "awayWinRate": 90,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 45,
+        "awayPistolWin": 48,
+        "homeAttackWin": 51,
+        "awayDefWin": 53,
+        "scrapedFkpr": {
+          "home": 0.6,
+          "away": 0.57
+        },
+        "scrapedKast": {
+          "home": 85,
+          "away": 81
+        },
+        "lastUpdate": "2026-06-09T16:15:32.718Z"
+      }
+    },
+    {
+      "id": "vlr-684628",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: Southeast Asia Split 2",
+      "home": "BOOM Esports",
+      "away": "Sharper Esports",
+      "homeLogo": "https://owcdn.net/img/629f1bdae82ab.png",
+      "awayLogo": "https://owcdn.net/img/698dc40a29cda.png",
+      "time": "2026-06-05T09:30:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.89,
+        "ms0": null,
+        "ms2": 1.81
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "natz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Nakya",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "d3ffo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Shiro",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NcSlasher",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "PTC",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kadoom",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Apinya",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Laz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NIZ",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Pearl, Fracture, Haven",
+        "homeWinRate": 62,
+        "awayWinRate": 63,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 50,
+        "awayPistolWin": 53,
+        "homeAttackWin": 54,
+        "awayDefWin": 56,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.57
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 81
+        },
+        "lastUpdate": "2026-06-07T15:12:19.361Z"
+      }
+    },
+    {
+      "id": "vlr-681321",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: South Asia Split 2",
+      "home": "Asterisk",
+      "away": "S8UL Esports",
+      "homeLogo": "https://owcdn.net/img/66ed612a08e34.png",
+      "awayLogo": "https://owcdn.net/img/67becb3c72954.png",
+      "time": "2026-06-05T07:10:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "odds": {
+        "ms1": 1.83,
+        "ms0": null,
+        "ms2": 1.87
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Trinity",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kohliii",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "r1seN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "kibojn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "karam1l",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "SkRossi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "RvK",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Yuvi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Anq",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xexxar",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Split, Ascent, Haven",
+        "homeWinRate": 60,
+        "awayWinRate": 75,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 58,
+        "awayPistolWin": 42,
+        "homeAttackWin": 46,
+        "awayDefWin": 48,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.57
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 81
+        },
+        "lastUpdate": "2026-06-07T15:12:19.793Z"
+      }
+    },
+    {
+      "id": "vlr-684627",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: Southeast Asia Split 2",
+      "home": "Fancy United Esports",
+      "away": "Oasis Gaming",
+      "homeLogo": "https://owcdn.net/img/697f25edef1f7.png",
+      "awayLogo": "https://owcdn.net/img/629f15187dd71.png",
+      "time": "2026-06-05T07:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.83,
+        "ms0": null,
+        "ms2": 1.87
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "f1cio",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "bucute",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "YESicaN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Nia",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "twilight",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "slathom999",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "tesseract",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "ZYND",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "marky",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "whitecat",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        "map": "Pearl, Haven, Split",
+        "homeWinRate": 95,
+        "awayWinRate": 48,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 42,
+        "awayPistolWin": 45,
+        "homeAttackWin": 48,
+        "awayDefWin": 51,
+        "scrapedFkpr": {
+          "home": 0.6,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 85,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-07T15:12:20.156Z"
+      }
+    },
+    {
+      "id": "vlr-681320",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: South Asia Split 2",
+      "home": "XØ IND",
+      "away": "Leosun Esports",
+      "homeLogo": "https://owcdn.net/img/67bc99f2a768a.png",
+      "awayLogo": "https://owcdn.net/img/69aed23d0d2bd.png",
+      "time": "2026-06-05T05:30:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.84,
+        "ms0": null,
+        "ms2": 1.86
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "SmokeA",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "FNooB",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kladenstein",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "RozsteR",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "SavageYoddha",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "luc1d",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "R0meo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "FLAMEE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "LOVE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "MAX",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Ascent, Haven, Lotus",
+        "homeWinRate": 31,
+        "awayWinRate": 18,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 50,
+        "awayPistolWin": 54,
+        "homeAttackWin": 55,
+        "awayDefWin": 57,
+        "scrapedFkpr": {
+          "home": 0.48,
+          "away": 0.45
+        },
+        "scrapedKast": {
+          "home": 69,
+          "away": 65
+        },
+        "lastUpdate": "2026-06-07T15:12:20.534Z"
+      }
+    },
+    {
+      "id": "vlr-681649",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Game Changers 2026: North America Stage 1",
+      "home": "FlyQuest RED",
+      "away": "Shopify Rebellion Gold",
+      "homeLogo": "https://owcdn.net/img/6478e8607ca46.png",
+      "awayLogo": "https://owcdn.net/img/679314e3d25f4.png",
+      "time": "2026-06-04T17:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "odds": {
+        "ms1": 1.83,
+        "ms0": null,
+        "ms2": 1.87
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "theia",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "edith",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "melya",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "evv",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Jazzyk1ns",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "dodonut",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "alexis",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Noia",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "sarahcat",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "lidyuh",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Split, Lotus, Ascent, Breeze, Haven",
+        "homeWinRate": 52,
+        "awayWinRate": 68,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 52,
+        "awayPistolWin": 55,
+        "homeAttackWin": 56,
+        "awayDefWin": 58,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.57
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 81
+        },
+        "lastUpdate": "2026-06-07T13:42:17.519Z"
+      }
+    },
+    {
+      "id": "vlr-681319",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: South Asia Split 2",
+      "home": "Revenant XSpark",
+      "away": "S8UL Esports",
+      "homeLogo": "https://owcdn.net/img/6a20030faecd7.png",
+      "awayLogo": "https://owcdn.net/img/67becb3c72954.png",
+      "time": "2026-06-04T09:30:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.85,
+        "ms0": null,
+        "ms2": 1.85
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Venka",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Hoax",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Techno",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Madelyn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "k1ngkappa",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "SkRossi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "RvK",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Yuvi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Anq",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xexxar",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Split, Breeze, Haven",
+        "homeWinRate": 77,
+        "awayWinRate": 92,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 59,
+        "awayPistolWin": 42,
+        "homeAttackWin": 46,
+        "awayDefWin": 48,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.6
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 85
+        },
+        "lastUpdate": "2026-06-05T17:33:52.035Z"
+      }
+    },
+    {
+      "id": "vlr-684626",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: Southeast Asia Split 2",
+      "home": "Trinity",
+      "away": "Jade Lions",
+      "homeLogo": "https://owcdn.net/img/698c77f5ed4d3.png",
+      "awayLogo": "https://owcdn.net/img/6a0bcef0ae6ac.png",
+      "time": "2026-06-04T08:45:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.83,
+        "ms0": null,
+        "ms2": 1.87
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "decoy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "diky",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "140",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Batenkh",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "santnas",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "2GE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Georggyyy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Nexi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Wild0reoo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "kkoruna",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "W"
+          ],
+          "away": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "Breeze, Ascent, Lotus",
+        "homeWinRate": 75,
+        "awayWinRate": 76,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 54,
+        "awayPistolWin": 57,
+        "homeAttackWin": 58,
+        "awayDefWin": 45,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 77
+        },
+        "lastUpdate": "2026-06-05T17:33:52.471Z"
+      }
+    },
+    {
+      "id": "vlr-684625",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: Southeast Asia Split 2",
+      "home": "555",
+      "away": "Looking For Home",
+      "homeLogo": "/img/vlr/tmp/vlr.png",
+      "awayLogo": "https://owcdn.net/img/6a14751b0d368.png",
+      "time": "2026-06-04T07:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.82,
+        "ms0": null,
+        "ms2": 1.88
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "canady",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "doffy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "aLerT",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Surf",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "endoist",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "BORKUM",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NDG",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "GabbyDiz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "13RD",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kel",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "Ascent, Lotus, Fracture",
+        "homeWinRate": 74,
+        "awayWinRate": 56,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 46,
+        "awayPistolWin": 50,
+        "homeAttackWin": 52,
+        "awayDefWin": 54,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.48
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 69
+        },
+        "lastUpdate": "2026-06-05T17:33:52.929Z"
+      }
+    },
+    {
+      "id": "vlr-686187",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: Korea WDG Split 2",
+      "home": "So:sweet",
+      "away": "X-CAST",
+      "homeLogo": "/img/vlr/tmp/vlr.png",
+      "awayLogo": "/img/vlr/tmp/vlr.png",
+      "time": "2026-06-04T07:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "odds": {
+        "ms1": 1.8,
+        "ms0": null,
+        "ms2": 1.9
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Zoltraak",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "YzaE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Xizen",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "KitScH",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rody",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Taegeuk",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Beom",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "rsd",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Efina",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "YJ",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L"
+          ]
+        },
+        "map": "Split, Haven, Lotus",
+        "homeWinRate": 51,
+        "awayWinRate": 18,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 53,
+        "awayPistolWin": 57,
+        "homeAttackWin": 57,
+        "awayDefWin": 59,
+        "scrapedFkpr": {
+          "home": 0.48,
+          "away": 0.45
+        },
+        "scrapedKast": {
+          "home": 69,
+          "away": 65
+        },
+        "lastUpdate": "2026-06-05T17:33:53.299Z"
+      }
+    },
+    {
+      "id": "vlr-681795",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: Japan Split 2",
+      "home": "IGZIST",
+      "away": "AGELITE",
+      "homeLogo": "https://owcdn.net/img/61b3107a6a139.png",
+      "awayLogo": "https://owcdn.net/img/698354a79aa30.png",
+      "time": "2026-06-04T06:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.83,
+        "ms0": null,
+        "ms2": 1.87
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "popogachi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Frxeez",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "oitaN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "kAyle",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "SID",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Moothie",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "fukukeN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Allen",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Banger",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Sayu",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "Haven, Breeze, Split",
+        "homeWinRate": 48,
+        "awayWinRate": 36,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 45,
+        "awayPistolWin": 49,
+        "homeAttackWin": 51,
+        "awayDefWin": 53,
+        "scrapedFkpr": {
+          "home": 0.51,
+          "away": 0.48
+        },
+        "scrapedKast": {
+          "home": 73,
+          "away": 69
+        },
+        "lastUpdate": "2026-06-05T17:33:53.604Z"
+      }
+    },
+    {
+      "id": "vlr-655316",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: DACH Evolution Stage 2",
+      "home": "AKA HERO",
+      "away": "eSports Cologne",
+      "homeLogo": "https://owcdn.net/img/69d11641486d6.png",
+      "awayLogo": "https://owcdn.net/img/63d1417eabc8e.png",
+      "time": "2026-04-18T11:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.9,
+        "ms0": null,
+        "ms2": 1.8
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "prayy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "luckeRRR",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "eNes",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Luc1d",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "bucher",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "felito",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "ScelzeR",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Leon",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NoMiss",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "pryxi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 40,
+        "awayWinRate": 41,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 55,
+        "awayPistolWin": 52,
+        "homeAttackWin": 54,
+        "awayDefWin": 52,
+        "scrapedFkpr": {
+          "home": 0.48,
+          "away": 0.48
+        },
+        "scrapedKast": {
+          "home": 69,
+          "away": 69
+        },
+        "lastUpdate": "2026-04-17T19:51:14.269Z"
+      }
+    },
+    {
+      "id": "vlr-649807",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: Türkiye Birlik Stage 2",
+      "home": "Dark Passage",
+      "away": "Bushido Wildcats",
+      "homeLogo": "https://owcdn.net/img/6533d06928972.png",
+      "awayLogo": "https://owcdn.net/img/695e78847ebd4.png",
+      "time": "2026-04-18T10:30:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.86,
+        "ms0": null,
+        "ms2": 1.84
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "doozy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Ro0t",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Frostt",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "b3zginn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Elyxo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Mikasa",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "SnapS",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "JulCáesar",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "krish",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Flick",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "W",
+            "W",
+            "L"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 61,
+        "awayWinRate": 34,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 55,
+        "awayPistolWin": 51,
+        "homeAttackWin": 54,
+        "awayDefWin": 52,
+        "scrapedFkpr": {
+          "home": 0.51,
+          "away": 0.45
+        },
+        "scrapedKast": {
+          "home": 73,
+          "away": 65
+        },
+        "lastUpdate": "2026-04-17T19:51:13.901Z"
+      }
+    },
+    {
+      "id": "vlr-649774",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: France Revolution Stage 2",
+      "home": "Esprit Shōnen",
+      "away": "Nuxeria Esport",
+      "homeLogo": "https://owcdn.net/img/695c9e032e21a.png",
+      "awayLogo": "https://owcdn.net/img/6908c78df288d.png",
+      "time": "2026-04-18T09:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.81,
+        "ms0": null,
+        "ms2": 1.89
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "keloqz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "poeth",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Ao",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Newzera",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "AKUMAAAAA",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "lowless",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "askoo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Lucio",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Yotaa",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "kztnotrui",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 37,
+        "awayWinRate": 38,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 41,
+        "awayPistolWin": 58,
+        "homeAttackWin": 59,
+        "awayDefWin": 57,
+        "scrapedFkpr": {
+          "home": 0.51,
+          "away": 0.51
+        },
+        "scrapedKast": {
+          "home": 73,
+          "away": 73
+        },
+        "lastUpdate": "2026-04-17T19:51:13.349Z"
+      }
+    },
+    {
+      "id": "vlr-657964",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: NORTH//EAST Stage 2",
+      "home": "Enterprise Esports",
+      "away": "EVOPLAY",
+      "homeLogo": "https://owcdn.net/img/68643d0b1c72b.png",
+      "awayLogo": "https://owcdn.net/img/694712b0376b5.png",
+      "time": "2026-04-18T09:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.83,
+        "ms0": null,
+        "ms2": 1.87
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "iluri",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "MAGNUM",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Lime",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Proxh",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "kozzy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "NeFi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "henky",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "demek",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Krizz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "bênjiro",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 83,
+        "awayWinRate": 42,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 47,
+        "awayPistolWin": 44,
+        "homeAttackWin": 48,
+        "awayDefWin": 46,
+        "scrapedFkpr": {
+          "home": 0.6,
+          "away": 0.51
+        },
+        "scrapedKast": {
+          "home": 85,
+          "away": 73
+        },
+        "lastUpdate": "2026-04-17T19:51:13.670Z"
+      }
+    },
+    {
+      "id": "vlr-642946",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: China Stage 1",
+      "home": "JD Mall JDG Esports\t\t\t\t\t\t\n\t\t\t\t\t\t\t(JDG Esports)",
+      "away": "EDward Gaming",
+      "homeLogo": "https://owcdn.net/img/64f9825408326.png",
+      "awayLogo": "https://owcdn.net/img/62c82049253b2.png",
+      "time": "2026-04-18T07:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.81,
+        "ms0": null,
+        "ms2": 1.89
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "stew",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "jkuro",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "zhe",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Yuicaw",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "coconut",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "nobody",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "ZmjjKK",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "CHICHOO",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Smoggy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Jieni7",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 67,
+        "awayWinRate": 82,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 48,
+        "awayPistolWin": 45,
+        "homeAttackWin": 49,
+        "awayDefWin": 47,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.57
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 81
+        },
+        "lastUpdate": "2026-04-17T19:51:12.813Z"
+      }
+    },
+    {
+      "id": "vlr-644668",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: Pacific Stage 1",
+      "home": "ZETA DIVISION",
+      "away": "DetonatioN FocusMe",
+      "homeLogo": "https://owcdn.net/img/62a411783d94d.png",
+      "awayLogo": "https://owcdn.net/img/63972e548cdc9.png",
+      "time": "2026-04-18T07:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.85,
+        "ms0": null,
+        "ms2": 1.85
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Absol",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "SyouTa",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "SugarZ3ro",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "eKo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Xdll",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Meiy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "SSeeS",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "yatsuka",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Caedye",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Akame",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "L"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 44,
+        "awayWinRate": 45,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 57,
+        "awayPistolWin": 53,
+        "homeAttackWin": 55,
+        "awayDefWin": 53,
+        "scrapedFkpr": {
+          "home": 0.48,
+          "away": 0.48
+        },
+        "scrapedKast": {
+          "home": 69,
+          "away": 69
+        },
+        "lastUpdate": "2026-04-17T19:51:13.075Z"
+      }
+    },
+    {
+      "id": "vlr-642947",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: China Stage 1",
+      "home": "TYLOO",
+      "away": "Dragon Ranger Gaming",
+      "homeLogo": "https://owcdn.net/img/63eb60fb08390.png",
+      "awayLogo": "https://owcdn.net/img/642233fc01f26.png",
+      "time": "2026-04-18T05:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.88,
+        "ms0": null,
+        "ms2": 1.82
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "splash",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Scales",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Erv",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "sword9",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "slowly",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Nicc",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Flex1n",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Life",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "vo0kashu",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Akeman",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 68,
+        "awayWinRate": 69,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 40,
+        "awayPistolWin": 57,
+        "homeAttackWin": 58,
+        "awayDefWin": 56,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 77
+        },
+        "lastUpdate": "2026-04-17T19:51:12.575Z"
+      }
+    },
+    {
+      "id": "vlr-644667",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: Pacific Stage 1",
+      "home": "Kiwoom DRX",
+      "away": "Global Esports",
+      "homeLogo": "https://owcdn.net/img/63b17abd77fc0.png",
+      "awayLogo": "https://owcdn.net/img/629f316ddd4dd.png",
+      "time": "2026-04-18T04:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.81,
+        "ms0": null,
+        "ms2": 1.89
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "MaKo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Hermes",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "yong",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "free1ng",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "HYUNMIN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "PatMen",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "UdoTan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kr1stal",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xavi8k",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Autumn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 85,
+        "awayWinRate": 72,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 45,
+        "awayPistolWin": 41,
+        "homeAttackWin": 46,
+        "awayDefWin": 59,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 77
+        },
+        "lastUpdate": "2026-04-17T19:51:12.327Z"
+      }
+    },
+    {
+      "id": "vlr-645481",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: Americas Stage 1",
+      "home": "FURIA",
+      "away": "Evil Geniuses",
+      "homeLogo": "https://owcdn.net/img/632be843b7d51.png",
+      "awayLogo": "https://owcdn.net/img/667462f046618.png",
+      "time": "2026-04-17T20:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.84,
+        "ms0": null,
+        "ms2": 1.86
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "artzin",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "nerve",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "eeiu",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "koalanoob",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "alym",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "C0M",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "supamen",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "bao",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Okeanos",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "dgzin",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "L",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 52,
+        "awayWinRate": 39,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 50,
+        "awayPistolWin": 46,
+        "homeAttackWin": 50,
+        "awayDefWin": 48,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.51
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 73
+        },
+        "lastUpdate": "2026-04-17T19:51:11.969Z"
+      }
+    },
+    {
+      "id": "vlr-645480",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: Americas Stage 1",
+      "home": "Cloud9",
+      "away": "ENVY",
+      "homeLogo": "https://owcdn.net/img/628addcbd509e.png",
+      "awayLogo": "https://owcdn.net/img/5f3ca822464a3.png",
+      "time": "2026-04-17T17:00:00.000Z",
+      "status": "pre",
+      "score": null,
+      "odds": {
+        "ms1": 1.83,
+        "ms0": null,
+        "ms2": 1.87
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Xeppaa",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "v1c",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Zellsis",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "penny",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "OXY",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "P0PPIN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Eggsterr",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Demon1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rossy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "keznit",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "W",
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "W",
+            "L"
+          ]
+        },
+        "map": "TBD, TBD, TBD",
+        "homeWinRate": 37,
+        "awayWinRate": 24,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 57,
+        "awayPistolWin": 54,
+        "homeAttackWin": 56,
+        "awayDefWin": 54,
+        "scrapedFkpr": {
+          "home": 0.51,
+          "away": 0.48
+        },
+        "scrapedKast": {
+          "home": 73,
+          "away": 69
+        },
+        "lastUpdate": "2026-04-17T19:51:11.714Z"
+      }
+    },
+    {
+      "id": "vlr-644727",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: EMEA Stage 1",
+      "home": "PCIFIC Esports",
+      "away": "FNATIC",
+      "homeLogo": "https://owcdn.net/img/656e2ae2b8a48.png",
+      "awayLogo": "https://owcdn.net/img/62a40cc2b5e29.png",
+      "time": "2026-04-17T13:40:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.89,
+        "ms0": null,
+        "ms2": 1.81
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "qpert",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "al0rante",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "cNed",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NINJA",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "seven",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Boaster",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "crashies",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "kaajak",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Veqaj",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Alfajer",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Split, Lotus, Haven",
+        "homeWinRate": 10,
+        "awayWinRate": 53,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 56,
+        "awayPistolWin": 53,
+        "homeAttackWin": 55,
+        "awayDefWin": 52,
+        "scrapedFkpr": {
+          "home": 0.45,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 65,
+          "away": 77
+        },
+        "lastUpdate": "2026-04-17T19:51:14.643Z"
+      }
+    },
+    {
+      "id": "vlr-644726",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: EMEA Stage 1",
+      "home": "FUT Esports",
+      "away": "Team Liquid",
+      "homeLogo": "https://owcdn.net/img/632be9976b8fe.png",
+      "awayLogo": "https://owcdn.net/img/640c381f0603f.png",
+      "time": "2026-04-17T11:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.87,
+        "ms0": null,
+        "ms2": 1.83
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "s0pp",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "xeus",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "yetujey",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "KROSTALY",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "sociablEE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "nAts",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "purp0",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "wayne",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "MiniBoo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "kamo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Breeze, Haven, Lotus",
+        "homeWinRate": 65,
+        "awayWinRate": 38,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 44,
+        "awayPistolWin": 40,
+        "homeAttackWin": 45,
+        "awayDefWin": 58,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.51
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 73
+        },
+        "lastUpdate": "2026-04-17T19:51:15.026Z"
+      }
+    },
+    {
+      "id": "vlr-644666",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: Pacific Stage 1",
+      "home": "Team Secret",
+      "away": "Paper Rex",
+      "homeLogo": "https://owcdn.net/img/629f13085ead6.png",
+      "awayLogo": "https://owcdn.net/img/62bbeba74d5cb.png",
+      "time": "2026-04-17T06:20:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.84,
+        "ms0": null,
+        "ms2": 1.86
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "JessieVash",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "kellyS",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Sylvan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "BerserX",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rimuru",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "invy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Jinggg",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "f0rsakeN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "d4v41",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "something",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "W",
+            "L",
+            "W",
+            "L",
+            "W"
+          ]
+        },
+        "map": "Breeze, Split, Fracture",
+        "homeWinRate": 28,
+        "awayWinRate": 71,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 52,
+        "awayPistolWin": 49,
+        "homeAttackWin": 52,
+        "awayDefWin": 50,
+        "scrapedFkpr": {
+          "home": 0.45,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 65,
+          "away": 77
+        },
+        "lastUpdate": "2026-04-17T19:51:15.311Z"
+      }
+    },
+    {
+      "id": "vlr-644665",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: Pacific Stage 1",
+      "home": "FULL SENSE",
+      "away": "VARREL",
+      "homeLogo": "https://owcdn.net/img/6537a7954d915.png",
+      "awayLogo": "https://owcdn.net/img/63a74624cc76a.png",
+      "time": "2026-04-17T04:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.83,
+        "ms0": null,
+        "ms2": 1.87
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Leviathan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Killua",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "primmie",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "JitBoyS",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Crws",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "C1ndeR",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Klaus",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "XuNa",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "oonzmlp",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Zexy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "L"
+          ],
+          "away": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Haven, Lotus, Bind",
+        "homeWinRate": 68,
+        "awayWinRate": 28,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 40,
+        "awayPistolWin": 57,
+        "homeAttackWin": 58,
+        "awayDefWin": 56,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.45
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 65
+        },
+        "lastUpdate": "2026-04-17T19:51:15.565Z"
+      }
+    },
+    {
+      "id": "vlr-650926",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: LATAM South ACE Masters",
+      "home": "ShindeN",
+      "away": "KRÜ SPARK",
+      "homeLogo": "https://owcdn.net/img/6748dec4df18c.png",
+      "awayLogo": "https://owcdn.net/img/69cfd386538cf.png",
+      "time": "2026-04-16T18:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.84,
+        "ms0": null,
+        "ms2": 1.86
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "vaiZ",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "nx1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "leadssj",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "adverso",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "rubkkoide",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "benG",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "jotinha",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "tkzin",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NagZ",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "mont1",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "L"
+          ]
+        },
+        "map": "Bind, Haven, Lotus",
+        "homeWinRate": 74,
+        "awayWinRate": 89,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 48,
+        "awayPistolWin": 44,
+        "homeAttackWin": 48,
+        "awayDefWin": 46,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.57
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 81
+        },
+        "lastUpdate": "2026-04-17T19:51:15.809Z"
+      }
+    },
+    {
+      "id": "vlr-650921",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Challengers 2026: LATAM South ACE Masters",
+      "home": "LEVIATÁN Academy",
+      "away": "9z Team",
+      "homeLogo": "https://owcdn.net/img/61b8888cc3860.png",
+      "awayLogo": "https://owcdn.net/img/65e447b0c2415.png",
+      "time": "2026-04-16T15:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.83,
+        "ms0": null,
+        "ms2": 1.87
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "tunaso",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kramz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "mrtn",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "deev",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "SykTap",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "MiradaNinja",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Kimbo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "skyppervz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Tuli",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "M1key",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "L"
+          ],
+          "away": [
+            "L",
+            "W",
+            "W",
+            "L",
+            "L"
+          ]
+        },
+        "map": "Lotus, Haven, Split",
+        "homeWinRate": 68,
+        "awayWinRate": 55,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 47,
+        "awayPistolWin": 43,
+        "homeAttackWin": 48,
+        "awayDefWin": 45,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.51
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 73
+        },
+        "lastUpdate": "2026-04-17T19:51:16.035Z"
+      }
+    },
+    {
+      "id": "vlr-644725",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: EMEA Stage 1",
+      "home": "Karmine Corp",
+      "away": "Team Heretics",
+      "homeLogo": "https://owcdn.net/img/627403a0d9e48.png",
+      "awayLogo": "https://owcdn.net/img/637b755224c12.png",
+      "time": "2026-04-16T13:30:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.87,
+        "ms0": null,
+        "ms2": 1.83
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "dos9",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "LewN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Avez",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "SUYGETSU",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "N4RRATE",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Boo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "koshmaras",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Wo0t",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "RieNs",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "benjyfishy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "L",
+            "L",
+            "L",
+            "L"
+          ],
+          "away": [
+            "W",
+            "L",
+            "L",
+            "L",
+            "W"
+          ]
+        },
+        "map": "Haven, Lotus, Fracture",
+        "homeWinRate": 10,
+        "awayWinRate": 37,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 52,
+        "awayPistolWin": 48,
+        "homeAttackWin": 51,
+        "awayDefWin": 49,
+        "scrapedFkpr": {
+          "home": 0.45,
+          "away": 0.51
+        },
+        "scrapedKast": {
+          "home": 65,
+          "away": 73
+        },
+        "lastUpdate": "2026-04-17T19:51:16.359Z"
+      }
+    },
+    {
+      "id": "vlr-644724",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: EMEA Stage 1",
+      "home": "Eternal Fire",
+      "away": "Team Vitality",
+      "homeLogo": "https://owcdn.net/img/6628980dcdaea.png",
+      "awayLogo": "https://owcdn.net/img/6466d79e1ed40.png",
+      "time": "2026-04-16T11:00:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "odds": {
+        "ms1": 1.81,
+        "ms0": null,
+        "ms2": 1.89
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "nekky",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Izzy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "audaz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Favian",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "echo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Jamppi",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "PROFEK",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Derke",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Chronicle",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Sayonara",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "away": [
+            "L",
+            "L",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Bind, Lotus, Breeze",
+        "homeWinRate": 48,
+        "awayWinRate": 50,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 59,
+        "awayPistolWin": 56,
+        "homeAttackWin": 57,
+        "awayDefWin": 55,
+        "scrapedFkpr": {
+          "home": 0.54,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 77,
+          "away": 77
+        },
+        "lastUpdate": "2026-04-17T19:51:16.649Z"
+      }
+    },
+    {
+      "id": "vlr-648494",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "Game Changers 2026: Southeast Asia Split 1",
+      "home": "36 Thieves",
+      "away": "IVY",
+      "homeLogo": "/img/vlr/tmp/vlr.png",
+      "awayLogo": "https://owcdn.net/img/69c74665562fb.png",
+      "time": "2026-04-16T08:40:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "odds": {
+        "ms1": 1.86,
+        "ms0": null,
+        "ms2": 1.84
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "Dau7",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Zelyd",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Imvietnamesegirl",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "BN",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "AMens",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "Tun",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Gold",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Annie",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Angela",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Víz",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "W",
+            "W",
+            "L",
+            "W",
+            "W"
+          ],
+          "away": [
+            "L",
+            "W",
+            "L",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Haven, Bind, Breeze",
+        "homeWinRate": 87,
+        "awayWinRate": 75,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 55,
+        "awayPistolWin": 52,
+        "homeAttackWin": 54,
+        "awayDefWin": 52,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.54
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 77
+        },
+        "lastUpdate": "2026-04-17T19:51:16.883Z"
+      }
+    },
+    {
+      "id": "vlr-642944",
+      "sport": "esports",
+      "game": "valorant",
+      "league": "VCT 2026: China Stage 1",
+      "home": "EDward Gaming",
+      "away": "Xi Lai Gaming",
+      "homeLogo": "https://owcdn.net/img/62c82049253b2.png",
+      "awayLogo": "https://owcdn.net/img/671742f863b9b.png",
+      "time": "2026-04-16T07:15:00.000Z",
+      "status": "post",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "odds": {
+        "ms1": 1.85,
+        "ms0": null,
+        "ms2": 1.85
+      },
+      "data": {
+        "players": {
+          "home": [
+            {
+              "name": "nobody",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "ZmjjKK",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "CHICHOO",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Smoggy",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Jieni7",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ],
+          "away": [
+            {
+              "name": "WsLeo",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Lysoar",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "NoMan",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "Rarga",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            },
+            {
+              "name": "happywei",
+              "agent": "?",
+              "rating": "-",
+              "kda": "-"
+            }
+          ]
+        },
+        "recentForm": {
+          "home": [
+            "L",
+            "W",
+            "W",
+            "W",
+            "W"
+          ],
+          "away": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+          ]
+        },
+        "map": "Lotus, Haven, Split",
+        "homeWinRate": 78,
+        "awayWinRate": 94,
+        "homeAgentComp": [],
+        "awayAgentComp": [],
+        "homePistolWin": 44,
+        "awayPistolWin": 40,
+        "homeAttackWin": 45,
+        "awayDefWin": 58,
+        "scrapedFkpr": {
+          "home": 0.57,
+          "away": 0.6
+        },
+        "scrapedKast": {
+          "home": 81,
+          "away": 85
+        },
+        "lastUpdate": "2026-04-17T19:51:17.189Z"
+      }
+    }
+  ]
+}
